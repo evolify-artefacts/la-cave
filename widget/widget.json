@@ -1,0 +1,20 @@
+{
+ "skill": "e73a1e9e.b01143dd",
+ "harness": "1.1",
+ "name": "La Cave poker",
+ "prompt": "Fais un widget de l'appli La Cave poker. Je veux que ce soit comme une app de poker avec une icône, pas mon score : mets La Cave et un logo",
+ "look": {
+  "level": 3,
+  "style": "Jeton et tapis",
+  "idea": "Une icône d'appli de poker qui ouvre La Cave",
+  "hero": "Un grand jeton avec un pique",
+  "archetype": "picture",
+  "palette": "rouge laqué, ivoire, champagne",
+  "type": "default"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "updates": []
+}

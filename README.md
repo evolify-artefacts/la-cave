@@ -1,5 +1,7 @@
 # La Cave
 
+<img src="images/couverture-carree.png" width="420" alt="La Cave">
+
 Le suivi de vos parties de poker entre potes : caves et recaves en direct, tournois, comptes façon Tricount, stats sur l'année et album photo.
 
 Deux façons de jouer :
@@ -7,16 +9,45 @@ Deux façons de jouer :
 - **Un téléphone pour la table** : marche tout de suite, sans compte. Tout reste dans ce navigateur.
 - **Un groupe partagé** : chacun son téléphone, avec une base de données à toi (voir plus bas). Chaque groupe est privé, seuls les membres voient les parties.
 
-## L'utiliser
+## L'ouvrir
 
-- **Par lien** : https://evolify-artefacts.github.io/la-cave/
-- **Dans une page (widget)** :
+**https://evolify-artefacts.github.io/la-cave/** : rien à installer, pas de compte.
+
+## L'installer comme une app
+
+L'icône carrée arrive sur l'écran d'accueil et l'appli s'ouvre en plein écran.
+
+- **iPhone** : ouvre le lien dans Safari, puis **Partager > Sur l'écran d'accueil**.
+- **Android** : ouvre le lien dans Chrome, puis **menu ⋮ > Installer l'application**.
+- **Ordinateur** : dans Chrome ou Edge, icône d'installation à droite de la barre d'adresse.
+
+## Le widget
+
+<img src="images/widget-carre.png" width="150" alt="Widget carré"> <img src="images/widget-moyen.png" width="316" alt="Widget moyen">
+
+**Widget iPhone** (iOS 26.4 ou plus récent, avec l'appli Claude) : télécharge `widget/widget.js` et `widget/widget.json`, joins-les à une conversation dans l'appli Claude sur l'iPhone et écris « Crée ce widget avec ces fichiers, sans rien changer ». Le petit format carré ressemble à une icône d'app et ouvre l'appli d'un appui.
+
+**Sur un site**, le carré cliquable :
+
+```html
+<iframe src="https://evolify-artefacts.github.io/la-cave/widget/" title="La Cave" style="width:170px;height:170px;border:0"></iframe>
+```
+
+ou l'appli entière :
 
 ```html
 <iframe src="https://evolify-artefacts.github.io/la-cave/" title="La Cave" style="width:100%;height:760px;border:0;border-radius:24px" allow="clipboard-write; web-share; screen-wake-lock"></iframe>
 ```
 
-- **Ta propre version** : bouton **Use this template** en haut du dépôt, puis **Settings > Pages > Deploy from a branch > main > Save**. Ton appli est en ligne une minute plus tard. Rien à installer, rien à compiler.
+## En faire ta version
+
+Bouton **Use this template** en haut du dépôt, puis **Settings > Pages > Deploy from a branch > main > Save**. Ton appli est en ligne une minute plus tard. Pour que le widget ouvre ta version, remplace l'adresse au début de `widget/widget.js`.
+
+## Les images
+
+<img src="images/ecran-1.png" width="180" alt="La table en direct"> <img src="images/ecran-2.png" width="180" alt="Le classement de l’année"> <img src="images/ecran-3.png" width="180" alt="Qui doit combien à qui"> <img src="images/ecran-4.png" width="180" alt="L’album des mains">
+
+Dans `images/` : la couverture carrée (1080 × 1080), les captures d'écran et les trois tailles du widget. `thumb.png` est l'aperçu du lien (1200 × 630).
 
 ## Activer les groupes partagés
 
