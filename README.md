@@ -97,3 +97,9 @@ Sur iPhone, l'appli ajoutée à l'écran d'accueil peut avoir son propre stockag
 | `config.js` | Les deux valeurs de ton projet Supabase |
 | `supabase/schema.sql` | Tables et règles de sécurité |
 | `vendor/`, `fonts/` | Bibliothèque Supabase et polices, avec leurs licences |
+
+## Licence
+
+[MIT](LICENSE), © 2026 Evolify : tu peux utiliser, modifier et partager cette appli, même pour un usage commercial, en gardant la mention de licence.
+
+Supabase et les polices Bodoni Moda et Figtree gardent leur propre licence libre (fichiers `LICENSE-…` dans `vendor/` et `fonts/`).
