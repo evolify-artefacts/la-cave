@@ -11,11 +11,13 @@ Deux façons de jouer :
 
 ## L'ouvrir
 
-**https://evolify-artefacts.github.io/la-cave/** : rien à installer, pas de compte.
+**https://evolify-artefacts.github.io/la-cave/**
+
+Gratuit. Pas de compte, pas d'abonnement, et **pas besoin de Claude** ni d'une autre IA : un navigateur suffit.
 
 ## L'installer comme une app
 
-L'icône carrée arrive sur l'écran d'accueil et l'appli s'ouvre en plein écran.
+L'icône carrée arrive sur l'écran d'accueil et l'appli s'ouvre en plein écran. C'est gratuit, sans magasin d'applis et sans Claude.
 
 - **iPhone** : ouvre le lien dans Safari, puis **Partager > Sur l'écran d'accueil**.
 - **Android** : ouvre le lien dans Chrome, puis **menu ⋮ > Installer l'application**.
@@ -24,8 +26,6 @@ L'icône carrée arrive sur l'écran d'accueil et l'appli s'ouvre en plein écra
 ## Le widget
 
 <img src="images/widget-carre.png" width="150" alt="Widget carré"> <img src="images/widget-moyen.png" width="316" alt="Widget moyen">
-
-**Widget iPhone** (iOS 26.4 ou plus récent, avec l'appli Claude) : télécharge `widget/widget.js` et `widget/widget.json`, joins-les à une conversation dans l'appli Claude sur l'iPhone et écris « Crée ce widget avec ces fichiers, sans rien changer ». Le petit format carré ressemble à une icône d'app et ouvre l'appli d'un appui.
 
 **Sur un site**, le carré cliquable :
 
@@ -39,9 +39,11 @@ ou l'appli entière :
 <iframe src="https://evolify-artefacts.github.io/la-cave/" title="La Cave" style="width:100%;height:760px;border:0;border-radius:24px" allow="clipboard-write; web-share; screen-wake-lock"></iframe>
 ```
 
+**En option, sur iPhone** : si tu as déjà l'appli Claude (iOS 26.4 ou plus récent), elle peut afficher un vrai widget. Télécharge `widget/widget.js` et `widget/widget.json`, joins-les à une conversation dans l'appli Claude sur l'iPhone et écris « Crée ce widget avec ces fichiers, sans rien changer ». Le petit format carré ressemble à une icône d'app et ouvre l'appli d'un appui. Sans Claude, l'icône installée plus haut ouvre l'appli de la même façon.
+
 ## En faire ta version
 
-Bouton **Use this template** en haut du dépôt, puis **Settings > Pages > Deploy from a branch > main > Save**. Ton appli est en ligne une minute plus tard. Pour que le widget ouvre ta version, remplace l'adresse au début de `widget/widget.js`.
+Il faut un compte GitHub, gratuit. Bouton **Use this template** en haut du dépôt, puis **Settings > Pages > Deploy from a branch > main > Save**. Ton appli est en ligne une minute plus tard. Tu peux modifier le code à la main ou avec l'IA de ton choix. Pour que le widget ouvre ta version, remplace l'adresse au début de `widget/widget.js`.
 
 ## Les images
 
